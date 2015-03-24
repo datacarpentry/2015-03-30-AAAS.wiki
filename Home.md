@@ -16,7 +16,7 @@ Data Carpentry's aim is to teach researchers basic concepts, skills, and tools f
 <a name="software">
 ###Installation instructions
 
-To participate in a Data Carpentry workshop, you will need working copies of the software described below. Please make sure to install everything (or at least to download the installers) before the start of your workshop. You will need R and Restudy. Details for installation for Windows and Mac are below. 
+To participate in a Data Carpentry workshop, you will need working copies of the software described below. Please make sure to install everything (or at least to download the installers) before the start of your workshop. You will need R and RStudio. Details for installation for Windows and Mac are below. 
 
 ### Windows
 
