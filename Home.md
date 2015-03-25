@@ -1,6 +1,6 @@
 # AAAS Data Carpentry Workshop
 ### March 30, 2015
-###Time: 8:30am - 4:30pm
+###Time: 8:30am - 5:00pm
 
 Instructors will be available starting at **8:00am** to help with any installation issues. Please bring your own laptop and power cord, and plan to come early if you do not have all the required software (R and RStudio) installed.
 
