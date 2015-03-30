@@ -1,6 +1,6 @@
 # AAAS Data Carpentry Workshop
 
-# Resources for follow up in the Washington DC area
+### Resources for follow up in the Washington DC area
 
 
 
