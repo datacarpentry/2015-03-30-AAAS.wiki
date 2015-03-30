@@ -1,4 +1,10 @@
 # AAAS Data Carpentry Workshop
+
+# Resources for follow up in the Washington DC area
+
+
+
+
 ### March 30, 2015
 ###Time: 8:30am - 5:00pm
 
